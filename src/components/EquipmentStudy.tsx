@@ -10,6 +10,9 @@ interface EquipmentStudyProps {
   };
 }
 
+/**
+ * Picks the equipment graphic for the study view: a transformer view when the active fault code is 87T, 24 or 63, otherwise a motor view, each labelled with its tripped or energized state.
+ */
 const renderEquipment = () => {
   const isTransformerFault = ['87T', '24', '63'].includes(activeFault?.code || '');
   

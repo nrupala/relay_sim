@@ -14,6 +14,9 @@ const { FAULT_REGISTRY } = require('../.test-dist/lib/faultRegistry.js');
 const { EQUIPMENT_TYPES } = require('../.test-dist/data/Registry.js');
 
 const sim = new RelaySim();
+/**
+ * Builds a balanced three-phase fault input for the engine: equal magnitude i on all phases, angles 0, -120 and 120 degrees.
+ */
 const balanced = (i) => ({ Iabc: [i, i, i], Iang: [0, -120, 120] });
 
 test('50 instantaneous overcurrent trips above 8 pu only', () => {

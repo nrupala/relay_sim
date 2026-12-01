@@ -2,6 +2,10 @@
 import { FAULT_REGISTRY } from './faultRegistry';
 
 export class RelaySim {
+  /**
+   * Evaluates one ANSI relay function against the given per-unit phase currents and returns its trip decision and operating time.
+   * The 51 element uses the IEEE very-inverse curve with a fixed 1.5 pu pickup and 0.5 time dial; the other implemented elements (50, 50G, 46, 49, 87T/87B, 24, 21, 67) apply fixed thresholds and fixed times, and any other code never trips.
+   */
   run(fault: { type: string, Iabc: number[], Iang: number[], V?: number, f?: number }) {
     const { type, Iabc, Iang, V = 1.0, f = 60 } = fault;
     const maxI = Math.max(...Iabc);

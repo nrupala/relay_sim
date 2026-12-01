@@ -1,4 +1,7 @@
 // Helper to generate points for a log-log plot
+/**
+ * Builds the log-log TCC points for the selected curve: multiples m run from 1.1 to 40 in x1.2 steps, each time computed as TD * (A / (m^p - 1) + B) from the curve constants for settings.curveType, with x scaled by settings.pickup.
+ */
 const generateCurvePoints = (settings) => {
   const points = [];
   // Standard TCC range: 1.1x to 100x Pickup

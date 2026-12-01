@@ -16,7 +16,10 @@ const EQUIPMENT_TYPES = {
   LINE: { id: 'line', label: 'Transmission Line', relays: ['21', '67', '79', '50/51'] }
 };
 
-export default function App() {
+export default /**
+ * Root component of the simulator: holds the equipment tab, fault inputs and per-tab system voltage, runs RelaySim on the current fault, and renders the equipment view, trip readout, telemetry (average current and MW at 0.85 power factor) and sequence-component panel alongside the control panel.
+ */
+function App() {
   const [activeTab, setActiveTab] = useState<'motor' | 'transformer' | 'bus' | 'line'>('motor');
   const [showHelp, setShowHelp] = useState(false);
   const [fault, setFault] = useState({
