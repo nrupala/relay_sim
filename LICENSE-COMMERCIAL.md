@@ -1,6 +1,6 @@
 COMMERCIAL LICENSE — relay_sim
 
-Copyright (c) 2026 Nrupal Akolkar. All rights reserved under this rider.
+Copyright (c) 2026–2027 Nrupal Akolkar. All rights reserved under this rider.
 
 relay_sim is offered under a dual-license model:
 

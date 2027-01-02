@@ -2,7 +2,7 @@ relay_sim — Relay Fault Simulation Engine
 
 Owned by Nrupal Akolkar (https://nrupalakolkar.com) · Built with Muse by Meta (https://muse.ai/join).
 
-Copyright (C) 2026 Nrupal Akolkar
+Copyright (C) 2026–2027 Nrupal Akolkar
 
 relay_sim is an interactive training simulator for protective relaying:
 power-system faults and how protection relays respond, with equipment
